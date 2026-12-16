@@ -1,4 +1,4 @@
-import { cp, mkdir, rm } from 'node:fs/promises';
+import { cp, mkdir, readdir, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -21,4 +21,12 @@ for (const entry of [
   await cp(path.join(root, entry), path.join(output, entry), {
     recursive: true,
   });
+}
+
+const rootEntries = await readdir(root, { withFileTypes: true });
+for (const entry of rootEntries) {
+  if (!entry.isFile()) continue;
+  if (/\.(?:mp3|mp4|png|jpg|jpeg|webp)$/i.test(entry.name)) {
+    await cp(path.join(root, entry.name), path.join(output, entry.name));
+  }
 }
