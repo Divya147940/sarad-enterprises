@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact SHARAD Enterprises in Pune or send a cleaning service request through WhatsApp." />
+    <title>Contact SHARAD Enterprises | Pune Cleaning Services</title>
+    <link rel="icon" type="image/png" href="assets/sarad-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="contact-page">
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <span>Pune's septic tank, drainage and sewage cleaning service</span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container nav-row">
+        <a class="brand" href="index.html" aria-label="SHARAD Enterprises home">
+          <img class="brand-logo" src="assets/sarad-logo.png" alt="SHARAD Enterprises logo" />
+          <span class="brand-copy"><strong>SHARAD</strong><small>ENTERPRISES</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#service-locations">Areas</a>
+          <a href="index.html#gallery">Our Work</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+          <label class="language-picker">
+            <span class="visually-hidden">Choose language</span>
+            <select class="language-select" aria-label="Choose language">
+              <option value="en">English</option>
+              <option value="hi">हिन्दी</option>
+              <option value="mr">मराठी</option>
+            </select>
+          </label>
+        </nav>
+        <a class="header-cta" href="tel:+918657325858"><svg class="header-cta-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.56 3.57.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.56 3.57a1 1 0 0 1-.25 1.02l-2.19 2.2Z"/></svg>&nbsp; +91 86573 25858</a>
+      </div>
+    </header>
+
+    <main class="container contact-content">
+      <section class="contact-intro">
+        <p class="eyebrow eyebrow-dark">WE'RE HERE TO HELP</p>
+        <h1>Contact SHARAD Enterprises</h1>
+        <p>Tell us what cleaning service you need and where. Fill out the form and continue to WhatsApp to send your request.</p>
+      </section>
+
+      <div class="contact-layout">
+        <section class="contact-form-card" id="service-request">
+          <h2>Request a cleaning service</h2>
+          <p class="contact-form-note">Fields marked with * are required. Your details will be placed in a WhatsApp message for you to review and send.</p>
+          <form id="contact-form">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="customer-name">Full name *</label>
+                <input id="customer-name" name="name" type="text" autocomplete="name" maxlength="100" required />
+              </div>
+              <div class="form-field">
+                <label for="customer-phone">Phone number *</label>
+                <input id="customer-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+\(\) \-]{7,20}" maxlength="20" aria-describedby="phone-help" required />
+                <small id="phone-help">Enter a number where we can reach you.</small>
+              </div>
+              <div class="form-field">
+                <label for="requested-service">Service needed *</label>
+                <select id="requested-service" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option>Septic Tank Cleaning</option>
+                  <option>Drainage Cleaning</option>
+                  <option>Residential Septic Tank Cleaning</option>
+                  <option>Commercial Septic Tank Cleaning</option>
+                  <option>Industrial Septic Tank Cleaning</option>
+                  <option>Main Line Cleaning</option>
+                  <option>Sewage Cleaning</option>
+                  <option>Other / Not sure</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="service-location">Service location *</label>
+                <input id="service-location" name="location" type="text" autocomplete="address-level2" maxlength="120" placeholder="Area / locality in or near Pune" required />
+              </div>
+              <div class="form-field form-field-full">
+                <label for="request-details">Additional details</label>
+                <textarea id="request-details" name="details" rows="5" maxlength="1000" placeholder="Describe your cleaning requirement (optional)"></textarea>
+              </div>
+            </div>
+            <label class="form-consent">
+              <input type="checkbox" name="consent" required />
+              <span>I agree to open WhatsApp with these details so I can review and send my service request. *</span>
+            </label>
+            <button class="button button-primary form-submit" type="submit">Continue to WhatsApp</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            <a id="whatsapp-fallback" class="whatsapp-fallback" href="#" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp with your request</a>
+          </form>
+        </section>
+
+        <aside class="contact-info-card">
+          <h2>Contact details</h2>
+          <p>Call SHARAD Enterprises to discuss your location, service requirements, availability, and applicable charges.</p>
+          <a class="contact-info-link" href="tel:+918657325858"><span>Main contact</span><strong>+91 86573 25858</strong></a>
+          <a class="contact-info-link" href="tel:+918657526464"><span>Alternate contact</span><strong>+91 86575 26464</strong></a>
+          <div class="contact-info-note"><strong>Service area</strong><span>Pune, Chakan, Baner, Pimpri, Nigdi, Bhosari and Hinjewadi. Please call to confirm availability for your location.</span></div>
+          <a class="contact-home-link" href="index.html#services">Explore all services &rarr;</a>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-trust"><div class="container"><span>&#9672; &nbsp; Residential Septic Tank Cleaning</span><span>&#9673; &nbsp; Commercial Cleaning Services</span><span>&#10022; &nbsp; Industrial Septic Tank Cleaning</span><span>&#10003; &nbsp; Pune &amp; Nearby Areas</span></div></div>
+      <div class="container footer-grid">
+        <div class="footer-about"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/sarad-logo.png" alt="SHARAD Enterprises logo" /><span class="brand-copy"><strong>SHARAD</strong><small>ENTERPRISES</small></span></a><p>SHARAD Enterprises provides septic tank, drainage, main line, and sewage cleaning services in Pune and nearby areas.</p><strong class="license">PUNE &middot; MAHARASHTRA</strong></div>
+        <div><h3>SERVICES</h3><a href="service.html?service=septic-tank">Septic Tank Cleaning</a><a href="service.html?service=drainage">Drainage Cleaning</a><a href="service.html?service=main-line">Main Line Cleaning</a><a href="service.html?service=sewage">Sewage Cleaning</a></div>
+        <div><h3>SERVICE AREAS</h3><a href="index.html#service-locations">Pune &middot; Chakan &middot; Baner</a><a href="index.html#service-locations">Pimpri &middot; Nigdi</a><a href="index.html#service-locations">Bhosari &middot; Hinjewadi</a></div>
+        <div><h3>CONTACT SHARAD</h3><a href="tel:+918657325858">+91 86573 25858</a><a href="tel:+918657526464">+91 86575 26464</a><a href="contact.html">Request a cleaning service</a></div>
+        <div><h3>INFORMATION</h3><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><a href="index.html#about">About SHARAD</a><a href="index.html#customer-reviews">Customer Reviews</a></div>
+      </div>
+      <div class="container footer-bottom"><span>&copy; 2026 SHARAD Enterprises. All rights reserved.</span><div><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><span>Created by <span class="footer-credit"><a href="https://indianexportwebmart.com/">Indian Export Webmart</a></span></span><span>Pune, Maharashtra</span></div></div>
+    </footer>
+    <script>
+      const contactForm = document.querySelector("#contact-form");
+      const statusMessage = document.querySelector("#form-status");
+      const fallbackLink = document.querySelector("#whatsapp-fallback");
+
+      contactForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        if (!contactForm.reportValidity()) {
+          return;
+        }
+
+        const data = new FormData(contactForm);
+        const message = [
+          "SHARAD Enterprises service request",
+          `Name: ${data.get("name").trim()}`,
+          `Phone: ${data.get("phone").trim()}`,
+          `Service: ${data.get("service")}`,
+          `Location: ${data.get("location").trim()}`,
+          data.get("details").trim() ? `Details: ${data.get("details").trim()}` : ""
+        ].filter(Boolean).join("\n");
+        const whatsappUrl = `https://wa.me/918657325858?text=${encodeURIComponent(message)}`;
+        const whatsappWindow = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
+        if (whatsappWindow) {
+          statusMessage.textContent = "WhatsApp opened in a new tab. Review your message there and press Send to submit it.";
+          fallbackLink.hidden = true;
+          return;
+        }
+
+        fallbackLink.href = whatsappUrl;
+        fallbackLink.hidden = false;
+        statusMessage.textContent = "Your request is ready. If WhatsApp did not open automatically, use the link below.";
+      });
+    </script>
+    <script src="language.js"></script>
+  </body>
+</html>
